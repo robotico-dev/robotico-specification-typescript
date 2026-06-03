@@ -1,5 +1,5 @@
-import type { Result } from "@robotico-dev/result";
-import { createSimpleError, errorOf, successOf } from "@robotico-dev/result";
+import type { Result } from "@robotico/result-typescript";
+import { createSimpleError, errorOf, successOf } from "@robotico/result-typescript";
 import type { ISpecification } from "./i-specification.js";
 
 /**

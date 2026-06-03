@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isError, isSuccess } from "@robotico-dev/result";
+import { isError, isSuccess } from "@robotico/result-typescript";
 import { specificationFromPredicate } from "./specification-from-predicate.js";
 import { specificationIsSatisfiedResult } from "./specification-is-satisfied-result.js";
 

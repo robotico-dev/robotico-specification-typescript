@@ -1,4 +1,4 @@
-= @robotico-dev/specification — design
+= @robotico/specification-typescript — design
 
 == Model
 

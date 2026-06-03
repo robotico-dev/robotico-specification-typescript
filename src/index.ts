@@ -1,5 +1,5 @@
 /**
- * @robotico-dev/specification — composable in-memory specifications (with `@robotico-dev/option`).
+ * @robotico/specification-typescript — composable in-memory specifications (with `@robotico/option-typescript`).
  *
  * @packageDocumentation
  */

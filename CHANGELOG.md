@@ -6,7 +6,7 @@
 
 ### Added
 
-- `specificationIsSatisfiedResult`; peer `@robotico-dev/result` ^1.0.1.
+- `specificationIsSatisfiedResult`; peer `@robotico/result-typescript` ^1.0.1.
 - Exported description-node variant types; split one type per file; peers `option` ^1.0.1.
 
 ## [1.0.0]

@@ -1,14 +1,13 @@
 # Contributing
 
-## One type per file
+## Versioning
 
-Each source file under `src/` must define **at most one** of:
+Semantic Versioning — update `CHANGELOG.md` for every release.
 
-- `type` alias
-- `interface`
-- `class`
-- `enum`
+**Woodpecker (Brokkr → dvalin):** bump `"version"` in `package.json` only, merge to `main` on `https://brokkr.robotico.dev/robotico/robotico-specification-typescript`. CI on `https://dvalin.robotico.dev` creates tag `v{version}` and copies the pack tarball to Verdaccio metal (`/var/lib/robotico/robotico-registry/npm/`), served at `https://download.robotico.dev/npm/`. Do not push release tags manually.
 
-Files may contain only functions, only constants, or only re-exports (`index.ts`). Do not add a second exported type to a file that already defines one.
+**dvalin secret:** `gitea_token` (Brokkr push for tags). Register the repo on dvalin once via `scripts/activate-woodpecker-dvalin.sh`.
 
-See `docs/adr/0001-one-type-per-file.md`.
+## Local verify
+
+`npm run verify` (lint, format, build, coverage, docs as configured in `package.json`).

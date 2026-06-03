@@ -1,5 +1,5 @@
-import type { Option } from "@robotico-dev/option";
-import { none, some } from "@robotico-dev/option";
+import type { Option } from "@robotico/option-typescript";
+import { none, some } from "@robotico/option-typescript";
 import type { ISpecification } from "./i-specification.js";
 
 /**

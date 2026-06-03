@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isNone, isSome } from "@robotico-dev/option";
+import { isNone, isSome } from "@robotico/option-typescript";
 import { firstSatisfying, specificationFromPredicate } from "./index.js";
 
 describe("firstSatisfying", () => {
